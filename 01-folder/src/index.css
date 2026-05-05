@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.parent {
+  min-height: 100vh;
+  width: 100%;
+  background: #111;
+  padding: 60px 0 0 60px; 
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.card {
+  height: 410px; /* Taller height to match the vertical spacing */
+  width: 285px;  /* Narrower width to match the screenshot */
+  background: #fff;
+  border-radius: 45px; /* Extremely rounded corners */
+  padding: 40px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* TOP SECTION */
+.top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.logo-area {
+  height: 45px;
+  width: 45px;
+  border-radius: 50%;
+  border: 1px solid #efefef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px;
+}
+
+.logo-area img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.save-btn {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid #e0e0e0;
+  padding: 5px 10px;
+  font-size: 11px;
+  border-radius: 8px;
+  background: transparent;
+  color: #999;
+  cursor: pointer;
+}
+
+/* CENTER SECTION */
+.center h3 {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.center h3 .days {
+  font-size: 10px;
+  font-weight: 400;
+  color: #bbb;
+  margin-left: 5px;
+}
+
+.center h2 {
+  font-size: 22px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+.tags {
+  display: flex;
+  gap: 8px;
+}
+
+.tag {
+  font-size: 11px;
+  background-color: #f1f1f1;
+  color: #444;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 8px;
+}
+
+/* BOTTOM SECTION */
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1.5px solid #c7c7c7af;
+  padding-top: 25px;
+}
+
+.price-loc h3 {
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.price-loc p {
+  font-size: 13px; 
+  color: #888;
+}
+
+.apply-btn {
+  background-color: #f1f1f1;
+  color: #000;
+  border: 1px solid #000; /* The key black outline from the video */
+  padding: 8px 14px;
+  font-weight: 700;
+  font-size: 12px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.bottom button{
+  background-color: black;
+  color: white;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  column-width: 600;
+}
+.bottom h3{
+  font-size: 17px;
+}
+.bottom p{
+  font-size: 10px;
+  color: #8d8d8d;
+}
